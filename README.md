@@ -41,7 +41,7 @@ flowchart LR
 ```
 
 ## Environment
-Built on the same lab as my [AD Identity Attack Detection Lab](https://github.com/shahoahmed/ad-identity-attack-detection-lab).
+Built on the same lab as my [Analyst over the Agent](https://github.com/shahoahmed/analyst-over-the-agent) project.
 
 | Component | Detail |
 |-----------|--------|
